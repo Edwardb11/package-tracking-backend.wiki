@@ -10,6 +10,37 @@ This is a project made in ExpressJs.
 * MySQL (Database).
 * Bcryptjs.
 
+## Goal
+
+@Get
+```bash
+Get packages by user
+Get all packages
+Get auth
+
+```
+
+@Post
+```bash
+Save packages by user
+Save end user
+Register client
+Register staff (Administrative page)
+```
+ 
+@Put
+```bash
+Update package status (administrative)
+Update the price of packages (administrative)
+```
+
+
+@Delete
+```bash
+delete staff
+Delete packages that have not been picked up 
+```
+
 ## Run locally
 
 1. Clone the project.
