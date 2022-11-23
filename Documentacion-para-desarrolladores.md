@@ -2,44 +2,61 @@ El backend de este proyecto es MySql y NodeJs usando el Framework ExpressJs
 
 **Tecnologías:**
 
-* Node(Backend.
-* Express.
+* Node(Backend).
+* Express(Framework).
 * Git and GitHub (Version Control).
-* JSON Web Tokens.
-* Sequelize ORM.
-* MySQL (Database).
-* Bcryptjs.
+* JSON Web Tokens(JWT Auth).
+* Sequelize ORM (Consultas SQL).
+* MySQL (Gestor de base de datos).
+* Bcryptjs (Encriptar datos).
 
-## Rutas necesarias de momento
+## Rutas necesarias 
 
 @Get
 ```bash
 Obtener paquetes por usuario
 Obtener todos los paquetes
-Obtener los estados de los paquetes
-Obtener autenticación
+Obtener los estados de los paquetes 
+Obtener roles
+Obtener estados
+Obtener pago
+Obtener tracking
+Obtener ultimo estado
+Obtener resumen para grafico
+Obtener pendiente de envio
+Obtener pendiente de pago
+Obtener enviados
+Obtener factura
+Obtener transacciones
+Obtener Token
 
 ```
 
 @Post
 ```bash
-Guardar paquetes por usuario
+Registrar paquetes por usuario
 Guardar usuario final
+Iniciar session
+Agregar roles
+Agregar transaccion
 Registrar cliente
 Registrar personal (En la página Administrativa)
+Actualizar el estado del paquete (administrativo)
+
 ```
  
 @Put
 ```bash
-Actualizar el estado del paquete (administrativo)
 Actualizar el precio de los paquetes (administrativo)
+Actualizar el estado de los empleado a inactivo
 ```
 
 
 @Delete
 ```bash
-eliminar personal
-Eliminar paquetes antes de ser recogidos (Clientes)
+Eliminar personal
+Eliminar roles
+Eliminar token
 ```
 
 ## Ejecutar localmente
@@ -66,6 +83,14 @@ Para ejecutar este proyecto, deberá agregar las siguientes variables de entorno
 Archivo: .env
 ACCESS_TOKEN_SECRET = jsfgfjguwrg8783wgbjs849h2fu3cnsvh8wyr8fhwfvi2g225
 REFRESH_TOKEN_SECRET = 825y8i3hnfjmsbv7gwajbl7fobqrjfvbs7gbfj2q3bgh8f42
+PORT = 5000
+MYSQLHOST = containers-us-west-49.railway.app
+MYSQLUSER = root
+MYSQLPASSWORD = B8DWKu6xUy2fAaAPXc2P
+MYSQLDATABASE = railway
+MYSQLPORT = 6787
+ORIGIN = https://package-tracking-frontend.vercel.app
+
 
 ```
 
